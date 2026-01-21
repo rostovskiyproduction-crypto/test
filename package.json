@@ -1,0 +1,20 @@
+{
+  "name": "clicker-game",
+  "version": "1.0.0",
+  "description": "A simple clicker game built with TypeScript.",
+  "main": "src/scripts/app.ts",
+  "scripts": {
+    "build": "tsc",
+    "postbuild": "cp src/index.html dist/index.html && rm -rf dist/styles && cp -R src/styles dist/styles || true && rm -rf dist/components && mkdir -p dist/components && cp -R src/components/*.js dist/components || true",
+    "start": "npm run build && lite-server --baseDir=dist",
+    "start:server": "node server/index.js",
+    "start:all": "npm run build && node server/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "lite-server": "^2.5.4"
+  },
+  "author": "",
+  "license": "ISC"
+}

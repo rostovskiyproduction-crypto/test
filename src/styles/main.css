@@ -1,0 +1,87 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #4CAF50;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.button {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #45a049;
+}
+
+.score {
+    font-size: 24px;
+    margin: 20px;
+}
+
+/* Purchase animation */
+
+.purchase-anim {
+    animation: popGlow 520ms cubic-bezier(.2,.9,.3,1) forwards;
+    transform-origin: center center;
+}
+
+@keyframes popGlow {
+    0% { transform: scale(1) translateY(0); box-shadow: 0 0 0 rgba(76,175,80,0); }
+    30% { transform: scale(1.18) translateY(-6px); box-shadow: 0 12px 30px rgba(76,175,80,0.45); }
+    60% { transform: scale(1.06) translateY(-3px); box-shadow: 0 8px 18px rgba(76,175,80,0.28); }
+    100% { transform: scale(1) translateY(0); box-shadow: 0 0 0 rgba(76,175,80,0); }
+}
+
+.flash-score {
+    animation: flashColor 600ms ease-out;
+    border-radius: 6px;
+}
+
+@keyframes flashColor {
+    0% { background-color: rgba(255,255,255,0); }
+    30% { background-color: rgba(255,240,200,0.65); }
+    100% { background-color: rgba(255,255,255,0); }
+}
+
+/* particles */
+.particle {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0.95;
+    transform: translate3d(0,0,0);
+    animation: particleFly 700ms cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+@keyframes particleFly {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    60% { opacity: 1; }
+    100% { transform: translateY(-60px) translateX(30px) scale(0.4); opacity: 0; }
+}

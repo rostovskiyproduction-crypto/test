@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Game</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Clicker Game</h1>
+        <div id="score">Score: 0</div>
+        <div id="multiplier">Click value: 1</div>
+        <div id="autoclickers">Autoclickers: 0</div>
+        <button id="click-button" class="button">Click Me!</button>
+        <button id="reset-button" class="button">Reset</button>
+    </div>
+
+    <section id="shop">
+        <h2>Shop</h2>
+        <div class="shop-item">
+            <button id="buy-x2" class="button">Buy x2 (100)</button>
+        </div>
+        <div class="shop-item">
+            <button id="buy-x4" class="button">Buy x4 (500)</button>
+        </div>
+        <div class="shop-item">
+            <button id="buy-x10" class="button">Buy x10 (1000)</button>
+        </div>
+        <div class="shop-item">
+            <button id="buy-autoclicker" class="button">Buy Autoclicker +1/sec (2000)</button>
+        </div>
+        <div class="shop-item">
+            <button id="reset-upgrades" class="button">Reset Upgrades (5000)</button>
+        </div>
+    </section>
+    <script src="scripts/app.js" type="module"></script>
+</body>
+</html>
